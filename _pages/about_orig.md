@@ -11,11 +11,11 @@ redirect_from:
 Bio
 =====
 
-I am currently a Ph.D. student in the National University of Singapore. And I am a member of the [Deep Learning in Theory and Practice Lab] at [School of Computing], [National University of Singapore], advised by [Prof. Kenji Kawaguchi]. Before that, I got my bachelor degree from University of Illinois at Urbana-Champaign and Zhejiang University.
+I am a Research Fellow in the [School of Computing](https://www.comp.nus.edu.sg/) at the [National University of Singapore](https://www.nus.edu.sg/), where I earned my Ph.D. in Computer Science. Earlier in my doctoral studies, I worked with Prof. Kenji Kawaguchi in the Deep Learning in Theory and Practice Lab. I earned my bachelor's degrees from the University of Illinois Urbana-Champaign and Zhejiang University.
 
-At present, I am interested in Physics-informed Neural Networks, Deep Learning Theory and Reinforcement Learning Theory.
+My research interests at the time included physics-informed neural networks, deep learning theory, and reinforcement learning theory.
 
-To know more about me, here is my [CV].
+See my [current homepage](/) and [CV](/files/Resume-Full-Li%20Jingshu.pdf).
 
 
 This is the front page of a website that is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io).

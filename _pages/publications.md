@@ -13,6 +13,24 @@ header:
 
 <ul class="pub-list">
 <li>
+  <strong>Materializing Human-AI Intimacy: How Users Extend AI Companions into the Physical World</strong><br>
+  <span><strong>Jingshu Li</strong>, Mandi Yang, Qian Wan, Renwen Zhang, Yi-Chieh Lee</span><br>
+  <em>CHI</em>, 2027.
+</li>
+
+<li>
+  <strong>After the Answer: Generative AI and Unequal Learning Conversion in Three Public Schools in Southern Brazil</strong><br>
+  <span>Xin Shu, Lei Shi, Tzu-Yu Weng, <strong>Jingshu Li</strong>, Lingling Ouyang, Isaac Bueno do Canto, Dante Barone, Wilk Oliveira</span><br>
+  <em>CHI</em>, 2027.
+</li>
+
+<li>
+  <strong>AI Social Support as a Bridge Toward Human Connection Through Shared Human Experiences</strong><br>
+  <span>Zicheng Zhu, <strong>Jingshu Li</strong>, Zimo Xia, Han Li, Renwen Zhang, Yi-Chieh Lee</span><br>
+  <em>CHI</em>, 2027.
+</li>
+
+<li>
   <strong>AI-exhibited Personality Traits Can Shape Human Self-concept through Conversations</strong><br>
   <span><strong>Jingshu Li</strong>, Tianqi Song, Nattapat Boonprakong, Zicheng Zhu, Yitian Yang, Yi-Chieh Lee</span><br>
   <em>CHI</em>, 2026. 
