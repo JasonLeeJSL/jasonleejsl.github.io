@@ -30,6 +30,7 @@ At present, I am focusing on topics about human-AI interaction, especially uncov
 
 News
 =====
+* Dec. 2026: Three papers have been accepted by CHI 2027! Thanks and congrats to my collaborators!
 * Mar. 2026: Our paper "AI-exhibited Personality Traits Can Shape Human Self-concept through Conversations" has been selected for a Best Paper Honorable Mention award at CHI 2026!
 * Jan. 2026: Three papers have been accepted by CHI 2026! Thanks and congrats to my collaborators! See you in Barcelona.
 * Sept. 2025: One paper has been accepted by International Journal of Human-Computer Studies (IJHCS).
