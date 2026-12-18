@@ -42,9 +42,10 @@ News
 
 Services
 =====
-* Poster Associate Chair, ACM CHI 2026
+* Associate Chair, ACM DIS 2027
 * Program Committee Member, ACM IUI 2026 & 2027
-* Conference reviewer: CHI 2025 & 2026, CHI 2025 LBW, IUI, ICHEC 2025, MobileHCI 2026
+* Poster Associate Chair, ACM CHI 2026
+* Conference reviewer: CHI 2025, 2026 & 2027, CHI 2025 LBW, CSCW, IUI, ICHEC 2025, MobileHCI 2026
 * Journal reviewer: ACM Transactions on Computer-Human Interaction (TOCHI); International Journal of Human-Computer Interaction (IJHCI); ACM Transactions on Interactive Intelligent Systems (TiiS); International Journal of Human-Computer Studies (IJHCS); Computers in Human Behavior; Technology, Mind, and Behavior
 
 Awards
@@ -52,7 +53,7 @@ Awards
 * Dean’s Graduate Research Excellence Award, School of Computing, NUS, 2026
 * Best Paper Honorable Mention, ACM CHI, 2026
 * Best Paper Honorable Mention, ACM CHI, 2025
-* Special Recognition for Outstanding Reviewers, ACM CHI, 2025 & 2026
+* Special Recognition for Outstanding Reviewers, ACM CHI, 2025, 2026 & 2027
 * Research Achievement Award, SoC, NUS, 2025
 
 <!-- For more info about me, here is my [CV](http://jasonleejsl.github.io/files/CV_Jingshu_Li.pdf). -->
